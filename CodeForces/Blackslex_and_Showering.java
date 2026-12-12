@@ -9,7 +9,7 @@ public class Blackslex_and_Showering
         {
             int n=in.nextInt();
             int arr[]=new int[n];
-            int maxs=0,s=0,tot=0;
+            int maxs,s,tot=0;
             for(int i=0;i<n;i++) arr[i]=in.nextInt();
             for(int i=0;i<n-1;i++) tot=tot + Math.abs(arr[i]-arr[i+1]); //total time taken
             //checking the time saved if either end floor gets skipped 
